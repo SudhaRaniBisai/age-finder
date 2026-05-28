@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+           Calculator
+        </title>
+       <style>
+        .div1
+{
+    width: 700px;
+    height: 500px;
+    background-color:pink;
+    margin: auto;
+}
+h1,h3{
+    text-align: center;
+}
+#date{
+width: 200px;
+    height: 35px;
+    display: block;
+    margin: auto;
+        }
+#btn{
+    display: block;
+    margin: auto;
+    width: 100px;
+    height: 30px;
+    background-color:white;
+}
+#p{
+    text-align: center;
+
+}
+       </style>
+    </head>
+    <body>
+        <div class="div1">
+            <h1>
+                Age Calculator
+            </h1>
+            <h3>
+                Enter your date of birth:
+            </h3>
+            <input id="date" type="date">
+            <br>
+            <button id="btn">Calculate Age</button>
+            <p id="p"></p>
+        </div>
+        <script >
+            
+        document.getElementById("btn").onclick = function () {
+
+    let val = document.getElementById("date").value;
+
+    let birthYear = new Date(val).getFullYear();
+
+    let age = 2026 - birthYear;
+
+    document.getElementById("p").innerHTML = "You are "+age+" years old";
+}
+        </script>
+    </body>
+</html>
